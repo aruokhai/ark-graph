@@ -1,0 +1,16 @@
+[package]
+name = "ark-graph"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "PoC: SuiteSparse:GraphBLAS vs BFS for Arkade transaction DAG ancestry"
+
+[dependencies]
+bitcoin = "0.32"
+
+[dev-dependencies]
+criterion = { version = "0.8", features = ["csv_output"] }
+
+[[bench]]
+name = "queries"
+harness = false

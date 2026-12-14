@@ -1,0 +1,16 @@
+tree4/1000000/descendants_root/bfs/t1
+                        time:   [78.054 ms 78.874 ms 79.723 ms]
+tree4/1000000/descendants_root/grb/t1
+                        time:   [119.12 ms 121.63 ms 125.30 ms]
+tree4/1000000/descendants_root/grb/t2
+                        time:   [105.77 ms 106.36 ms 106.98 ms]
+tree4/1000000/descendants_root/grb/t4
+                        time:   [97.197 ms 98.238 ms 99.441 ms]
+merge20/1000000/origin_merge/bfs/t1
+                        time:   [11.594 µs 11.729 µs 11.876 µs]
+merge20/1000000/origin_merge/grb/t1
+                        time:   [69.932 µs 70.480 µs 71.039 µs]
+merge20/1000000/origin_merge/grb/t2
+                        time:   [76.852 µs 78.624 µs 80.860 µs]
+merge20/1000000/origin_merge/grb/t4
+                        time:   [79.832 µs 81.397 µs 83.548 µs]
